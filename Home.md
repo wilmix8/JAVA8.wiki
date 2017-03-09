@@ -8,7 +8,7 @@ JAVA8   is    invented by   wilmix  jemin j   in  JDollar at 2017  and  it is  f
 
 JDOLLAR  is  focused  on   ADVANCED BUSINESS with Mobile Apps.
 
-1) But  JAVA8  is used  by JAVA/J2ee  Professionals  and it  is focused  only on Mobile APPS.
+1) But  JAVA8  is used  by JAVA7  Professionals  and it  is focused  only on Mobile APPS.
 
 2) JSaucer never permits and it is used only
 
@@ -62,6 +62,6 @@ It is the best Programming language which interact with JAVA8.
 
 18) BHTML and CSP => it is an Banking Programming Language invented in JAVA7.
 
-19)  JAVA/J2ee Framework => Struts,Spring ,Hibernate,JSF,java webservices and EJB,etc.
+19)  FRAMEWORK  SIMILLAR  to  struts ,spring ,hibernate.
 
-20) HERE   JAVA/J2ee class file  or  JAVA7 .exe or  JAVA7 .dll  is used.
+20) HERE     JAVA7 .exe or  JAVA7 .dll  is used.
