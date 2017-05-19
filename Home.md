@@ -67,4 +67,4 @@ It is the best Programming language which interact with JAVA8.
 20) HERE     JAVA7 .exe or  JAVA7 .dll  is used.
 ......
  
-32)  HERE  ONLY   JDK1.8,JDk1.7 ,Jdk1.6  tools  are  used  in JAVA8 compiler.
+22)  HERE  ONLY   JDK1.8,JDk1.7 ,Jdk1.6  tools  are  used  in JAVA8 compiler.
