@@ -6,7 +6,7 @@ Welcome to the JAVA8 wiki!
 
 JAVA8   is    invented by   wilmix  jemin j   in  JDollar at 2017  and  it is  focused  only  on MobileApps.
 
-JDOLLAR  is  focused  on   ADVANCED BUSINESS with Mobile Apps.
+JDOLLAR  is  focused  on   ADVANCED BUSINESS with Mobile Apps for JAVA/J2ee  professionals.
 
 1) But  JAVA8  is used  by JAVA7  Professionals  and it  is focused  only on Mobile APPS.
 
@@ -65,3 +65,6 @@ It is the best Programming language which interact with JAVA8.
 19)  FRAMEWORK  SIMILLAR  to  struts ,spring ,hibernate.
 
 20) HERE     JAVA7 .exe or  JAVA7 .dll  is used.
+......
+ 
+32)  HERE  ONLY   JDK1.8,JDk1.7 ,Jdk1.6  tools  are  used  in JAVA8 compiler.
