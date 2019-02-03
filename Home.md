@@ -1,16 +1,20 @@
 Welcome to the JAVA8 wiki!
 ============================
 
+# JAVA8
+========
+
 JAVA8   is    invented by   wilmix  jemin j   in  JDollar at 2017  and  it is  focused  only  on MobileApps
 
-for  java/j2ee  and  OAKJAVA7  Professionals.
-
-Note:  Some information   are  hidden  from hackers.
+for   OAKJAVA7  Professionals.
 
 
-JDOLLAR  is  focused  on   ADVANCED BUSINESS with Mobile Apps.
+Note:  Some  information  are hidden  from hackers.
 
-1) But  JAVA8  is used  by JAVA7  Professionals  and it  is focused  only on Mobile APPS.
+
+JAVA8  is  focused  on   ADVANCED BUSINESS with  Wallet Mobile Apps.
+
+1) But  JAVA8  is used  by JAVA7.0  Professionals  and it  is focused  only on Wallet Mobile APPS.
 
 2) JSaucer never permits and it is used only
 
@@ -46,7 +50,7 @@ with Merits
 
 It is the best Programming language which interact with JAVA8.
 
-10) Petal -> It is used with VJAVA, JAVA, JAVA8 professionals
+10) Petal -> It is used with VJAVA, JAVA7.0, JAVA8 professionals
 
 11) WPLUS -> Attractive Indian latest Programming Language
 
@@ -70,6 +74,6 @@ It is the best Programming language which interact with JAVA8.
 
 31) JAVA8  is  a  Part  of  Jdollar(JWEB)  and  can  be  used   with  JAVA7.
  
-32) JAVA1.8 Advanced Business:  It  is  focused   with  JDollar(JWEB)  Advanced Business.
-
-33) JAVA/J2ee  Frameworks:  Only  JAVA/J2ee  frameworks  are  focused and  used  with JAVA8 p.L.
+32) JAVA1.8 Advanced Business:  It  is  focused   with  JAVA8  Advanced Business.
+Advanced Business  is  the  way  of  making  projects  available  at  any time.
+JAVA1.8 Advanced Business  will  run    without   client.
