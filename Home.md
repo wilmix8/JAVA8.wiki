@@ -12,10 +12,10 @@ for   OAKJAVA7 /(Java/j2ee) Professionals.
 JAVA8(OakJava8) is focused on ADVANCED BUSINESS with Mobile Apps and Mobile WebApplication.
 
 But JAVA8 is used by OAK(JAVA7) and JAVA/j2ee Professionals and it is focused only on Mobile APPS
-and Mobile WebApplication.
+and Mobile WebApplication
+and  It's  Ranked  a  World No:3 Programming Language.
 
 Note:  Some  information  are hidden  from hackers.
-
 
 JAVA8  is  focused  on   ADVANCED BUSINESS with  Wallet Mobile Apps  and  Mobile  Webapplication.
 
